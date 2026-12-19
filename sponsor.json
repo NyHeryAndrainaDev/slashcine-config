@@ -1,1 +1,15 @@
-{"contact":{"email":"slashmada@gmail.com","whatsapp":"","telephone":""},"sponsor":{"actif":false,"nom":"","texte":"","lien":"","image":""}} 
+{
+  "contact": {
+    "email": "slashmada@gmail.com",
+    "whatsapp": "261332687117",
+    "telephone": "0345095682"
+  },
+  "sponsor": {
+    "actif": true,
+    "nom": "Boutique test",
+    "texte": "Produit test",
+    "lien": "https://github.com/NyHeryAndrainaDev",
+    "image": ""
+  },
+  "maj": "2026-12-19T09:35:34.482Z"
+}
