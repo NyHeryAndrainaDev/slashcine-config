@@ -4,12 +4,26 @@
     "whatsapp": "261332687117",
     "telephone": "0345095682"
   },
-  "sponsor": {
+  "sponsors": [
+    {
+      "id": "boutique-test-ndr",
+      "actif": true,
+      "nom": "Boutique test",
+      "texte": "Produit test",
+      "lien": "https://www.mediafire.com/file/gka4dlkbyj7lr6c/T6Requiem.apk/file",
+      "logo": "",
+      "medias": []
+    }
+  ],
+  "interstitiel": {
     "actif": true,
-    "nom": "Boutique test",
-    "texte": "Produit test",
-    "lien": "https://github.com/NyHeryAndrainaDev",
-    "image": ""
+    "intervalle_min": 10,
+    "delai_min_s": 5,
+    "delai_max_s": 30,
+    "inclure_defaut": true
   },
-  "maj": "2026-12-19T09:35:34.482Z"
+  "banniere": {
+    "rotation_s": 5
+  },
+  "maj": "2026-12-19T10:51:34.378Z"
 }
