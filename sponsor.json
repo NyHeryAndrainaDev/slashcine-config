@@ -10,9 +10,11 @@
       "actif": true,
       "nom": "Boutique test",
       "texte": "Produit test",
-      "lien": "https://www.mediafire.com/file/gka4dlkbyj7lr6c/T6Requiem.apk/file",
-      "logo": "",
-      "medias": []
+      "lien": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4",
+      "logo": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4",
+      "medias": [
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4"
+      ]
     }
   ],
   "interstitiel": {
@@ -25,5 +27,5 @@
   "banniere": {
     "rotation_s": 5
   },
-  "maj": "2026-12-19T10:51:34.378Z"
+  "maj": "2026-12-19T18:18:38.397Z"
 }
