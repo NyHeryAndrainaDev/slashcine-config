@@ -6,9 +6,9 @@
   },
   "sponsors": [
     {
-      "id": "test-918",
+      "id": "boutique-test-ndr",
       "actif": true,
-      "nom": "Test",
+      "nom": "Boutique test",
       "texte": "Produit test",
       "lien": "https://madakyoto.pythonanywhere.com/media/test/6b28bac95d4709.png",
       "logo": "https://madakyoto.pythonanywhere.com/media/test/6b28bac95d4709.png",
@@ -27,5 +27,5 @@
   "banniere": {
     "rotation_s": 5
   },
-  "maj": "2026-12-21T05:49:32.148Z"
+  "maj": "2026-12-21T05:52:13.534Z"
 }
