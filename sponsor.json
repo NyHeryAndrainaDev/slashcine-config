@@ -10,10 +10,10 @@
       "actif": true,
       "nom": "Boutique test",
       "texte": "Produit test",
-      "lien": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4",
-      "logo": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4",
+      "lien": "https://www.pexels.com/photo/view-of-sunrise-above-mountains-with-dark-cloudy-sky-6335993/",
+      "logo": "https://www.pexels.com/photo/view-of-sunrise-above-mountains-with-dark-cloudy-sky-6335993/",
       "medias": [
-        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4"
+        "https://www.pexels.com/photo/view-of-sunrise-above-mountains-with-dark-cloudy-sky-6335993/"
       ]
     }
   ],
@@ -27,5 +27,5 @@
   "banniere": {
     "rotation_s": 5
   },
-  "maj": "2026-12-19T18:18:38.397Z"
+  "maj": "2026-12-21T05:47:15.336Z"
 }
