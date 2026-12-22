@@ -4,17 +4,10 @@
     "whatsapp": "261332687117",
     "telephone": "0345095682"
   },
-  "sponsors": [
+  "pubs": [
     {
-      "id": "boutique-test-ndr",
-      "actif": true,
-      "nom": "Boutique test",
-      "texte": "Produit test",
-      "lien": "https://madakyoto.pythonanywhere.com/media/test/6b28bac95d4709.png",
-      "logo": "https://madakyoto.pythonanywhere.com/media/test/6b28bac95d4709.png",
-      "medias": [
-        "https://madakyoto.pythonanywhere.com/media/test/6b28bac95d4709.png"
-      ]
+      "id": "pnccin",
+      "url": "https://raw.githubusercontent.com/NyHeryAndrainaDev/slashcine-config/main/pubs/test.json"
     }
   ],
   "interstitiel": {
@@ -27,5 +20,5 @@
   "banniere": {
     "rotation_s": 5
   },
-  "maj": "2026-12-21T05:52:13.534Z"
+  "maj": "2026-12-22T02:51:51.863Z"
 }
