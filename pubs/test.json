@@ -1,0 +1,12 @@
+{
+  "nom": "Boutique test",
+  "texte": "Promo de lancement",
+  "icone": "LIEN_PHOTO",
+  "action": {
+    "type": "whatsapp",
+    "valeur": "261340000000",
+    "message": "Salama, tiako ny dokam-barotra",
+    "libelle": "Soraty izahay"
+  },
+  "medias": ["https://github.com/NyHeryAndrainaDev/slashcine-config"]
+}
