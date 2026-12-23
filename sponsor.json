@@ -4,7 +4,12 @@
     "whatsapp": "261332687117",
     "telephone": "0345095682"
   },
-  "pubs": [],
+  "pubs": [
+    {
+      "id": "pu6ivl",
+      "url": "https://raw.githubusercontent.com/NyHeryAndrainaDev/slashcine-config/main/pubs/essai.json"
+    }
+  ],
   "interstitiel": {
     "actif": true,
     "intervalle_min": 10,
@@ -15,5 +20,5 @@
   "banniere": {
     "rotation_s": 5
   },
-  "maj": "2026-12-23T13:04:28.376Z"
+  "maj": "2026-12-23T13:10:51.092Z"
 }
