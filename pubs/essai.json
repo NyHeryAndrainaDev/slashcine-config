@@ -1,0 +1,10 @@
+{
+  "nom": "Boutique Essai",
+  "texte": "Pub de test SlashCine : appuie sur le bouton.",
+  "action": {
+    "type": "ussd",
+    "valeur": "#111#",
+    "libelle": "Composer le code"
+  },
+  "medias": [https://images.unsplash.com/photo-1519501025264-65ba15a82390]
+}
