@@ -6,10 +6,6 @@
   },
   "pubs": [
     {
-      "id": "panue4",
-      "url": "https://raw.githubusercontent.com/NyHeryAndrainaDev/slashcine-config/main/pubs/essai.json"
-    },
-    {
       "id": "pxt5xk",
       "url": "https://raw.githubusercontent.com/NyHeryAndrainaDev/slashcine-config/main/pubs/essai.json"
     }
@@ -24,5 +20,5 @@
   "banniere": {
     "rotation_s": 5
   },
-  "maj": "2026-12-23T13:45:56.193Z"
+  "maj": "2026-12-23T14:16:08.571Z"
 }
