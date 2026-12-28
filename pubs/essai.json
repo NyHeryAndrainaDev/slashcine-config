@@ -1,11 +1,11 @@
 {
-  "nom": "Boutique Essai",
-  "texte": "Pub de test SlashCine : appuie sur le bouton.",
-  "icone": "https://madakyoto.pythonanywhere.com/media/test/6b29e3944a09d5.png",
+  "nom": "Page Facebook officiel",
+  "texte": "Araho ny pejy ahafahanao manaraka ny vaovao rehetra.",
+  "icone": "https://madakyoto.pythonanywhere.com/media/test/6b28bac95d4709.png",
   "action": {
-    "type": "ussd",
-    "valeur": "#111#",
-    "libelle": "Composer le code"
+    "type": "url",
+    "valeur": "https://www.facebook.com/profile.php?id=61598031028818",
+    "libelle": "Voir notre page Facebook"
   },
-  "medias": ["https://madakyoto.pythonanywhere.com/media/vid-o-test/6b2be57b75060d.mp4"]
+  "medias": ["https://madakyoto.pythonanywhere.com/media/subscribe/6b32837b16874d.gif"]
 }
